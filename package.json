@@ -1,0 +1,38 @@
+{
+  "name": "agent-open-cli-http-util",
+  "version": "0.1.0",
+  "description": "Use OpenCLI Browser Bridge cookies with standards-compatible HTTP requests.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js"
+  },
+  "keywords": [
+    "opencli",
+    "browser-bridge",
+    "cookie",
+    "fetch",
+    "http"
+  ],
+  "author": "chengzi12130",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@jackwener/opencli": "^1.8.6"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
